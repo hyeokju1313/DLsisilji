@@ -1,0 +1,16 @@
+# 4차: 최종 후보(산식 보정 + 할인율 0.6 + 지수평균)의 같은 조건 A2C·REINFORCE, 지수평균 빼기, 넘침 환경 할인율 0.6
+runs/r4_final_noema/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --gamma 0.6
+runs/r4_final_algos/a2c_s0 --algo a2c --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/r4_final_algos/reinforce_s0 --algo reinforce --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/r4_s12_g060/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.6
+runs/r4_s12_resid_g060/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --obs-hint --action-mode residual --gamma 0.6
+runs/r4_final_noema/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --gamma 0.6
+runs/r4_final_algos/a2c_s1 --algo a2c --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/r4_final_algos/reinforce_s1 --algo reinforce --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/r4_s12_g060/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.6
+runs/r4_s12_resid_g060/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --obs-hint --action-mode residual --gamma 0.6
+runs/r4_final_noema/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --gamma 0.6
+runs/r4_final_algos/a2c_s2 --algo a2c --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/r4_final_algos/reinforce_s2 --algo reinforce --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/r4_s12_g060/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.6
+runs/r4_s12_resid_g060/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --obs-hint --action-mode residual --gamma 0.6

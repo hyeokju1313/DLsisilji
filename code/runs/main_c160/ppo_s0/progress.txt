@@ -1,0 +1,1 @@
+update 800/800  train_delay 100.1  val 76.7  best 75.7  elapsed 5.6m  eta 0.0m

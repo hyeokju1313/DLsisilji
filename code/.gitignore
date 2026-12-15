@@ -1,0 +1,9 @@
+.venv/
+.claude/
+__pycache__/
+*.pyc
+runs/*/*/model_last.pt
+dist/
+nb_runs/
+_shipped/
+.DS_Store

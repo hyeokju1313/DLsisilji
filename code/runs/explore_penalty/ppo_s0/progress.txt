@@ -1,0 +1,1 @@
+update 1500/1500  train_delay 91.3  val 80.1  best 74.0  elapsed 9.0m  eta 0.0m

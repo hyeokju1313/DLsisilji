@@ -1,0 +1,30 @@
+| 다시 만든 파일 | 행 수 | 함께 낸 파일과 같은 행 |
+|---|---|---|
+| results/ablation8_base/test_rows.csv | 4801 | 4801 |
+| results/dev_formula/base/grid_rows.csv | 1281 | 1280 |
+| results/dev_formula/base_ext/grid_rows.csv | 641 | 641 |
+| results/dev_formula/spill12/grid_rows.csv | 3841 | 3837 |
+| results/dev_formula/spill12_ext/grid_rows.csv | 641 | 641 |
+| results/final8_base/bias_rule_dev.csv | 321 | 321 |
+| results/final8_base/bias_rule_test.csv | 481 | 481 |
+| results/final8_base/test_rows.csv | 3361 | 3361 |
+| results/final8_spill12/bias_rule_dev.csv | 241 | 241 |
+| results/final8_spill12/test_rows.csv | 3841 | 3841 |
+| 합계 | 19450 | 19445 |
+함께 낸 결과와 다른 행: 5개(아래에 모두 보인다)
+
+results/dev_formula/base/grid_rows.csv  (- 함께 낸 값, + 다시 만든 값)
+   config,mode,alpha,beta,scenario,seed,avg_delay,worst_approach_delay,blocked_sec
+ - lane_a0.25_b1,lane,0.25,1.0,left_heavy,700000,68.5470607661823,95.63124604680581,0
+ + lane_a0.25_b1,lane,0.25,1.0,left_heavy,700000,68.50511889035667,95.61100569259962,0
+
+results/dev_formula/spill12/grid_rows.csv  (- 함께 낸 값, + 다시 만든 값)
+   config,mode,alpha,beta,scenario,seed,avg_delay,worst_approach_delay,blocked_sec
+ - est_a0.5_b1,est,0.5,1.0,shift,700002,76.18131499496813,101.0227576974565,604
+ + est_a0.5_b1,est,0.5,1.0,shift,700002,76.17930224756793,101.0227576974565,604
+ - move_a0.25_b1,move,0.25,1.0,shift,700001,80.12091878589007,92.70175438596492,487
+ + move_a0.25_b1,move,0.25,1.0,shift,700001,80.16045939294504,92.70175438596492,487
+ - move_a0.5_b1,move,0.5,1.0,left_heavy,700009,65.26171809841534,74.35332893869479,888
+ + move_a0.5_b1,move,0.5,1.0,left_heavy,700009,65.18298582151793,74.34475939353987,886
+ - move_a0.5_b1,move,0.5,1.0,shift,700004,77.12972250083584,93.96640316205534,481
+ + move_a0.5_b1,move,0.5,1.0,shift,700004,77.12821798729522,93.86297760210803,482

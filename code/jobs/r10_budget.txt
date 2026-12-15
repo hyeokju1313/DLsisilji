@@ -1,0 +1,7 @@
+# 10회차(공정 비교): 학습에 쓰는 시뮬레이터 주기를 DL과 맞춘다. 최종 PPO와 같은 설정에 업데이트만 5,000번(학습 200만 주기)
+runs/r10_ppo5k_base/ppo_s0 --algo ppo --seed 0 --updates 5000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/r10_ppo5k_spill12/ppo_s0 --algo ppo --seed 0 --updates 5000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/r10_ppo5k_base/ppo_s1 --algo ppo --seed 1 --updates 5000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/r10_ppo5k_spill12/ppo_s1 --algo ppo --seed 1 --updates 5000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/r10_ppo5k_base/ppo_s2 --algo ppo --seed 2 --updates 5000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/r10_ppo5k_spill12/ppo_s2 --algo ppo --seed 2 --updates 5000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8

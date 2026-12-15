@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":12.609655047,"data":"notebook: /kaggle/input/sigrl-submission/notebooks/02_retrain_from_scratch.ipynb\n"}
+,{"stream_name":"stdout","time":3678.134252956,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stdout","time":3678.134324703,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stdout","time":3678.134330833,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stdout","time":3678.134335519,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stdout","time":3678.134339791,"data":"[NbConvertApp] Converting notebook /kaggle/working/02_retrain_from_scratch.ipynb to notebook\n"}
+,{"stream_name":"stdout","time":3678.134344094,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stdout","time":3678.134348251,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stdout","time":3678.134352539,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stdout","time":3678.134356658,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":3678.134365508,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stdout","time":3678.134369428,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stdout","time":3678.134372271,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stdout","time":3678.134375039,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":3678.134377988,"data":"[NbConvertApp] Writing 318338 bytes to /kaggle/working/executed_02_retrain_from_scratch.ipynb\n"}
+,{"stream_name":"stdout","time":3678.134381505,"data":"\n"}
+,{"stream_name":"stdout","time":3678.192484222,"data":"{\"notebook\": \"02_retrain_from_scratch.ipynb\", \"nbconvert_exit\": 0, \"errors\": [], \"minutes\": 61.3}\n"}
+,{"stream_name":"stderr","time":3680.481704302,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3680.999777159,"data":"[NbConvertApp] Writing 286369 bytes to __results__.html\n"}
+]

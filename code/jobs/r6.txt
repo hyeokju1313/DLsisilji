@@ -1,0 +1,9 @@
+# 6차: 넘침 환경 4,000번 학습, 기본 환경 배치 32 에피소드(같은 표본 수), 재현성 확인(최종 실행 두 개를 같은 인자로 다시 학습)
+runs/r6_s12_u4000/ppo_s0 --algo ppo --seed 0 --updates 4000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/r6_resid_ep32/ppo_s0 --algo ppo --seed 0 --updates 1000 --episodes-per-update 32 --eval-every 5 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/r6_s12_u4000/ppo_s1 --algo ppo --seed 1 --updates 4000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/r6_resid_ep32/ppo_s1 --algo ppo --seed 1 --updates 1000 --episodes-per-update 32 --eval-every 5 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/r6_s12_u4000/ppo_s2 --algo ppo --seed 2 --updates 4000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/r6_resid_ep32/ppo_s2 --algo ppo --seed 2 --updates 1000 --episodes-per-update 32 --eval-every 5 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/repro_check/final_ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/repro_check/g095_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.95

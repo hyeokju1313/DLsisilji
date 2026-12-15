@@ -1,0 +1,16 @@
+# 2차 개선 후보: 할인율 {0.9, 0.8} x {기본 행동, 산식 제안 관측, 산식 보정 행동}(1차에서 0.9가 기본 행동에 효과)
+runs/r2_resid_g090/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.9
+runs/r2_resid_g090/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.9
+runs/r2_resid_g090/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.9
+runs/r2_hint_g090/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --gamma 0.9
+runs/r2_hint_g090/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --gamma 0.9
+runs/r2_hint_g090/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --gamma 0.9
+runs/r2_g080/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.8
+runs/r2_g080/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.8
+runs/r2_g080/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.8
+runs/r2_resid_g080/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.8
+runs/r2_resid_g080/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.8
+runs/r2_resid_g080/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.8
+runs/r2_hint_g080/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --gamma 0.8
+runs/r2_hint_g080/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --gamma 0.8
+runs/r2_hint_g080/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --gamma 0.8

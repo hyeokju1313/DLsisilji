@@ -1,0 +1,16 @@
+# 5차: PPO 구성요소 ablation(clip만 끔, 반복 1번), 넘침 환경 할인율 0.9, 넘침 환경 A2C·REINFORCE(할인율 0.8 기본 행동)
+runs/r5_final_noclip/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --clip 0
+runs/r5_final_ep1/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --epochs 1
+runs/r5_s12_g090/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.9
+runs/r5_s12_algos/a2c_s0 --algo a2c --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/r5_s12_algos/reinforce_s0 --algo reinforce --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/r5_final_noclip/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --clip 0
+runs/r5_final_ep1/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --epochs 1
+runs/r5_s12_g090/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.9
+runs/r5_s12_algos/a2c_s1 --algo a2c --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/r5_s12_algos/reinforce_s1 --algo reinforce --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/r5_final_noclip/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --clip 0
+runs/r5_final_ep1/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --epochs 1
+runs/r5_s12_g090/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.9
+runs/r5_s12_algos/a2c_s2 --algo a2c --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/r5_s12_algos/reinforce_s2 --algo reinforce --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8

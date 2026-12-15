@@ -1,0 +1,7 @@
+# 확인한 버전(2026-11-28, macOS 26.6, Python 3.14.3, CPU). GPU는 필요 없다.
+# 학습·평가
+torch==2.11.0
+numpy==2.4.4
+pillow==12.2.0
+# 보고서 그림(sigrl/plots.py)
+matplotlib==3.11.2

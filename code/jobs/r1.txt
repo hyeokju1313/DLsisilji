@@ -1,0 +1,16 @@
+# 1차 개선 후보(모두 2차 설정 = 관측 지수평균 + 2,000번 업데이트 위에서 한 가지씩)
+runs/r1_anneal/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --lr-anneal
+runs/r1_anneal/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --lr-anneal
+runs/r1_anneal/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --lr-anneal
+runs/r1_obsnorm/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-norm
+runs/r1_obsnorm/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-norm
+runs/r1_obsnorm/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-norm
+runs/r1_hint/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint
+runs/r1_hint/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint
+runs/r1_hint/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint
+runs/r1_resid/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual
+runs/r1_resid/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual
+runs/r1_resid/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual
+runs/r1_g090/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.9
+runs/r1_g090/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.9
+runs/r1_g090/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.9

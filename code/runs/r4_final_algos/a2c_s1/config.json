@@ -1,0 +1,113 @@
+{
+  "algo": {
+    "algo": "a2c",
+    "gamma": 0.6,
+    "gae_lambda": 0.95,
+    "lr": 0.0003,
+    "clip": 0.0,
+    "epochs": 1,
+    "minibatch": 0,
+    "episodes_per_update": 16,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "hidden": 128,
+    "updates": 2000,
+    "lr_anneal": false,
+    "obs_norm": false
+  },
+  "env": {
+    "signal": {
+      "cycle": 160,
+      "yellow": 3,
+      "all_red": 2,
+      "plan": [
+        46,
+        24,
+        46,
+        24
+      ],
+      "min_green": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "ped_min_green": [
+        35,
+        0,
+        35,
+        0
+      ],
+      "max_green": [
+        70,
+        40,
+        70,
+        40
+      ],
+      "max_change": 10
+    },
+    "flow": {
+      "startup_loss": 2.0,
+      "sat_headway": 2.0,
+      "right_factor": 0.75,
+      "rtor_wait": 4,
+      "rtor": true,
+      "left_bay": 0
+    },
+    "demand": {
+      "base_vph": [
+        200.0,
+        1000.0,
+        150.0
+      ]
+    },
+    "n_cycles": 25,
+    "action_steps": [
+      2,
+      5
+    ],
+    "obs_scale": 20.0,
+    "reward_scale": 10000.0,
+    "obs_noise": 0.0,
+    "obs_ema": true,
+    "action_mode": "residual",
+    "target_step": 5,
+    "change_penalty": 0.0,
+    "ema_beta": 0.5,
+    "obs_hint": true,
+    "hint_alpha": 0.5
+  },
+  "seed": 1,
+  "args": {
+    "algo": "a2c",
+    "seed": 1,
+    "updates": 2000,
+    "episodes_per_update": 16,
+    "lr": 0.0003,
+    "eval_every": 10,
+    "val_seeds": 3,
+    "obs_noise": 0.0,
+    "obs_ema": true,
+    "ent_coef": 0.01,
+    "action_mode": "residual",
+    "obs_hint": true,
+    "obs_norm": false,
+    "lr_anneal": false,
+    "gamma": 0.6,
+    "hidden": 128,
+    "left_bay": 0,
+    "change_penalty": 0.0,
+    "cycle": 0,
+    "out": "runs/r4_final_algos/a2c_s1"
+  },
+  "versions": {
+    "python": "3.14.3",
+    "torch": "2.11.0",
+    "numpy": "2.4.4"
+  },
+  "started": "2026-11-28 14:54:56",
+  "finished": "2026-11-28 15:21:55",
+  "best_val": 70.64348846415402,
+  "train_minutes": 26.99
+}

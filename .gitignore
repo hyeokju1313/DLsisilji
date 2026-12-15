@@ -1,0 +1,11 @@
+# 가상환경, 캐시, 편집기와 도구 설정(실행에 필요 없음)
+.venv/
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+# 실행 중에 생기는 폴더와 파일(code/.gitignore에도 있음)
+code/dist/
+code/nb_runs/
+code/_shipped/
+code/runs/*/*/model_last.pt

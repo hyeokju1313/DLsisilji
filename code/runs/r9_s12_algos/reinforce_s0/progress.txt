@@ -1,0 +1,1 @@
+update 2000/2000  train_delay 212.8  val 97.2  best 94.6  elapsed 42.3m  eta 0.0m

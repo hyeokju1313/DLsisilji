@@ -1,0 +1,37 @@
+# 최종 실험(보고서 수치). 개선 회차(jobs/r1.txt~r5.txt)에서 개발 시드로 고른 설정을 같은 시드로 다시 돌린다.
+# 기본 환경: PPO + 산식 보정 행동 + 할인율 0.6 + 도착 지수평균. A2C·REINFORCE는 같은 설정
+runs/final_base/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/final_base/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/final_base/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/final_base/a2c_s0 --algo a2c --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/final_base/a2c_s1 --algo a2c --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/final_base/a2c_s2 --algo a2c --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/final_base/reinforce_s0 --algo reinforce --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/final_base/reinforce_s1 --algo reinforce --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/final_base/reinforce_s2 --algo reinforce --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+# 기본 환경 ablation: 최종 PPO에서 한 가지씩 뺀다
+runs/ablation_base/ppo_move_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.6
+runs/ablation_base/ppo_move_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.6
+runs/ablation_base/ppo_move_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.6
+runs/ablation_base/ppo_g095_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.95
+runs/ablation_base/ppo_g095_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.95
+runs/ablation_base/ppo_g095_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.95
+runs/ablation_base/ppo_noema_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --gamma 0.6
+runs/ablation_base/ppo_noema_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --gamma 0.6
+runs/ablation_base/ppo_noema_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --gamma 0.6
+runs/ablation_base/ppo_noclip_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --clip 0
+runs/ablation_base/ppo_noclip_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --clip 0
+runs/ablation_base/ppo_noclip_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --clip 0
+runs/ablation_base/ppo_ep1_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --epochs 1
+runs/ablation_base/ppo_ep1_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --epochs 1
+runs/ablation_base/ppo_ep1_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --epochs 1
+# 좌회전 차로 12대(넘침) 환경: 기본 행동 + 할인율 0.8 + 도착 지수평균
+runs/final_spill12/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/final_spill12/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/final_spill12/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/final_spill12/a2c_s0 --algo a2c --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/final_spill12/a2c_s1 --algo a2c --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/final_spill12/a2c_s2 --algo a2c --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/final_spill12/reinforce_s0 --algo reinforce --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/final_spill12/reinforce_s1 --algo reinforce --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8
+runs/final_spill12/reinforce_s2 --algo reinforce --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --left-bay 12 --gamma 0.8

@@ -1,0 +1,15 @@
+# 9회차 ablation: 8회차 최종 PPO(runs/r8_resid_tuned_g060)에서 한 가지씩 뺀다(같은 시드 3개).
+# 산식 보정 행동 빼기는 runs/ablation_base/ppo_move(산식 제안을 쓰지 않으므로 계수와 상관없음),
+# 출발점 산식의 계수 맞춤 빼기는 7회차 이전 최종 PPO(runs/final_base/ppo)를 그대로 쓴다.
+runs/r9_ablation/ppo_g095_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.95
+runs/r9_ablation/ppo_noema_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --gamma 0.6
+runs/r9_ablation/ppo_noclip_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --clip 0
+runs/r9_ablation/ppo_ep1_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --epochs 1
+runs/r9_ablation/ppo_g095_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.95
+runs/r9_ablation/ppo_noema_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --gamma 0.6
+runs/r9_ablation/ppo_noclip_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --clip 0
+runs/r9_ablation/ppo_ep1_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --epochs 1
+runs/r9_ablation/ppo_g095_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.95
+runs/r9_ablation/ppo_noema_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --gamma 0.6
+runs/r9_ablation/ppo_noclip_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --clip 0
+runs/r9_ablation/ppo_ep1_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --epochs 1

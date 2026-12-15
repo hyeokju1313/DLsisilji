@@ -1,0 +1,41 @@
+# 최종 실험(보고서 5장의 모든 수치). 개발 시드로 고른 설정을 학습 시드 0, 1, 2로 돌린다.
+# 한 줄 = "<출력 폴더> <sigrl.train 인자>". scripts/run_batch.sh가 동시에 돌린다.
+# 기본 환경: 계수 맞춘 산식(alpha 1.0, beta 0.25) 위 산식 보정 행동 + 할인율 0.6 + 도착 지수평균. A2C·REINFORCE는 같은 설정
+runs/final8_base/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/final8_base/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/final8_base/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/final8_base/a2c_s0 --algo a2c --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/final8_base/a2c_s1 --algo a2c --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/final8_base/a2c_s2 --algo a2c --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/final8_base/reinforce_s0 --algo reinforce --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/final8_base/reinforce_s1 --algo reinforce --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+runs/final8_base/reinforce_s2 --algo reinforce --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6 --hint-alpha 1.0 --hint-beta 0.25
+# 기본 환경 ablation: 최종 PPO에서 한 가지씩 뺀다
+runs/ablation8_base/ppo_g095_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.95
+runs/ablation8_base/ppo_g095_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.95
+runs/ablation8_base/ppo_g095_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.95
+runs/ablation8_base/ppo_noema_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --gamma 0.6
+runs/ablation8_base/ppo_noema_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --gamma 0.6
+runs/ablation8_base/ppo_noema_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --gamma 0.6
+runs/ablation8_base/ppo_noclip_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --clip 0
+runs/ablation8_base/ppo_noclip_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --clip 0
+runs/ablation8_base/ppo_noclip_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --clip 0
+runs/ablation8_base/ppo_ep1_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --epochs 1
+runs/ablation8_base/ppo_ep1_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --epochs 1
+runs/ablation8_base/ppo_ep1_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-hint --action-mode residual --hint-alpha 1.0 --hint-beta 0.25 --obs-ema --gamma 0.6 --epochs 1
+runs/ablation8_base/ppo_move_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.6
+runs/ablation8_base/ppo_move_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.6
+runs/ablation8_base/ppo_move_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --gamma 0.6
+runs/ablation8_base/ppo_hintdefault_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/ablation8_base/ppo_hintdefault_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+runs/ablation8_base/ppo_hintdefault_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --gamma 0.6
+# 좌회전 차로 12대(넘침) 환경: 차로 대기로 넘침을 추정한 산식(est, alpha 0.75, beta 0.15) 위 산식 보정 행동 + 할인율 0.8 + 도착 지수평균
+runs/final8_spill12/ppo_s0 --algo ppo --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/final8_spill12/ppo_s1 --algo ppo --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/final8_spill12/ppo_s2 --algo ppo --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/final8_spill12/a2c_s0 --algo a2c --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/final8_spill12/a2c_s1 --algo a2c --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/final8_spill12/a2c_s2 --algo a2c --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/final8_spill12/reinforce_s0 --algo reinforce --seed 0 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/final8_spill12/reinforce_s1 --algo reinforce --seed 1 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
+runs/final8_spill12/reinforce_s2 --algo reinforce --seed 2 --updates 2000 --eval-every 10 --val-seeds 3 --obs-ema --obs-hint --action-mode residual --left-bay 12 --hint-spill est --hint-alpha 0.75 --hint-beta 0.15 --gamma 0.8
